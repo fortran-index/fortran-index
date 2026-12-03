@@ -82,6 +82,7 @@ and pull requests as part of the Fortran index initiative:
   * https://github.com/fortran-lang/webpage/pull/707
   * https://github.com/fortran-lang/webpage/pull/704
   * https://github.com/fortran-lang/webpage/pull/708
+  * https://github.com/fortran-lang/webpage/pull/738
 * Dependabot:
   * https://github.com/fortran-lang/webpage/pull/686
   * https://github.com/fortran-lang/webpage/pull/659
