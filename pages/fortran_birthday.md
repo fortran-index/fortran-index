@@ -1,6 +1,6 @@
 title: Celebrating 70 years of Fortran
 author: Joe Wallwork
-date: Last Updated: November 2026
+date: Last Updated: December 2026
 
 <p align="right">
   <img width="150" height="150" src="https://fortran-lang.org/_static/fortran-logo-256x256.png">
@@ -10,16 +10,20 @@ date: Last Updated: November 2026
 
 Fortran has been supporting scientific software engineering and critical
 infrastructure for 70 years. To celebrate this, the
-[Institute of Computing for Climate Science (ICCS)][ICCS] will be holding a
+[Institute of Computing for Climate Science (ICCS)][ICCS] held a
 'birthday party' on 1 December 2026 at the [Science and Industry Museum][MOSI],
 in Manchester, UK. The timing was chosen to align with
 [Computing Insights UK (CIUK)][CIUK] - 'the UK's premier conference for HPC and
-associated research' - which will be held a short walk away between 2-4 December
+associated research' - which was held a short walk away between 2-4 December
 2026.
+
+![logo](|media|/birthday.jpg "Workshop photo"){width=100%}
+Workshop photo courtesy of [Chris
+Foster](https://www.chrisfosterphotography.com).
 
 ### Outline
 
-The birthday party event will have three parts:
+The birthday party event had three parts:
 
 - 10:00-13:00 - Parallel small community meetings: Fortran index hackathon and
                 Fortran testing code clinic.
@@ -30,8 +34,8 @@ The birthday party event will have three parts:
 
 ### Small community meetings
 
-There will be two parallel small community meetings from 10:00-13:00, which you
-can opt into when filling out the registration form.
+There were two parallel small community meetings from 10:00-13:00, which you
+could opt into when filling out the registration form.
 
 #### Fortran index hackathon
 
@@ -63,26 +67,23 @@ Come with your code, leave with the foundations of a working test suite!
 
 ### Workshop programme
 
-The main workshop will be held from 14:30-18:15 in the museum conference suite.
-It will take the form of a retrospective, with three sections: *past*,
+The main workshop was held from 14:30-18:15 in the museum conference suite.
+It took the form of a retrospective, with three sections: *past*,
 *present*, and *future*. The sections are expanded upon below and are also
 available [as a Fortran program][programme]!
 
 #### Past: Keynote address
 
 <div style="display: flex; align-items: center; gap: 10px;">
-  <p>The main workshop will begin with a keynote address by <strong>Damian Rouson</strong> from <strong>Lawrence Berkeley National Laboratory</strong>. Damian's talk will act as a retrospective of the past 70 years, covering successes and challenges and motivating attendees to see how far we've come.</p>
+  <p>The main workshop began with a keynote address by <strong>Damian Rouson</strong> from <strong>Lawrence Berkeley National Laboratory</strong>. Damian's talk acted as a retrospective of the past 70 years, covering successes and challenges and motivating attendees to see how far we've come.</p>
   <img src="https://raw.githubusercontent.com/fortran-index/fortran-index/refs/heads/main/pages/media/Damian.jpeg" alt="Damian Rouson" title="Damian Rouson" style="width: 60%;">
 </div>
 
 #### Present: Lightning talks
 
-The 'Present' section will begin with cutting birthday cakes to be served during
-a refreshment break!
-
-There will also be a number of short talks, including sponsor talks on the
-Fortran work they support, lightning talks on exciting developments underway
-right now, and lightning talks on community initiatives that are making waves.
+There was a number of short talks, including lightning talks on exciting
+developments underway right now and lightning talks on community initiatives
+that are making waves.
 
 ##### Exciting developments
 
@@ -99,14 +100,14 @@ right now, and lightning talks on community initiatives that are making waves.
 
 #### Future: Break-out discussion
 
-The main workshop will culminate in an extended break-out discussion on the next
+The main workshop culminated in an extended break-out discussion on the next
 70 years and what direction we as a community would like the Fortran language
-and its community to go in. We would like to hear from everyone, from all career
+and its community to go in. We heard from everyone, from all career
 stages and from across academia, government, industry, vendors, and funders.
 
 #### Poster presentations
 
-Posters will be presented during the drinks reception.
+Posters were presented during the drinks reception.
 
 1. *Fortran usage statistics from the UK national HPC service ARCHER2* - **Andy Turner, EPCC**
 2. *FLight: A Mechanised Semantics for a Subset of Fortran* - **Nikolaus Huber and Dominic Orchard, University of Cambridge**
@@ -142,18 +143,11 @@ agreed to sponsor the event.
 
 ### Registration
 
-Attendance will be free of charge, thanks to the support of our funders and
+Attendance was free of charge, thanks to the support of our funders and
 sponsors.
 
-To register, complete the following form:
-[https://forms.gle/NjXfManJWmwLX7sc7][form].
-
-Whilst it will be a primarily in-person event, there will also be an option to
+Whilst it was be a primarily in-person event, there was also be an option to
 join remotely via Zoom.
-
-**Registration are now subject to availability. You will receive a calendar
-invite as confirmation if your registration is successful upon completing the
-form.**
 
 ### More information
 
