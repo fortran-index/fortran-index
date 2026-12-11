@@ -73,6 +73,10 @@ and pull requests as part of the Fortran index initiative:
   [#735](https://github.com/fortran-lang/webpage/pull/735)
 * Scope package search to package index
   [#730](https://github.com/fortran-lang/webpage/pull/730)
+* Automate weekly contributor updates and site rebuild
+  [#746](https://github.com/fortran-lang/webpage/pull/746)
+* Python Fortran Rosetta Stone
+  [#747](https://github.com/fortran-lang/webpage/pull/747)
 * Add or update package index packages:
   * https://github.com/fortran-lang/webpage/pull/670
   * https://github.com/fortran-lang/webpage/pull/603
