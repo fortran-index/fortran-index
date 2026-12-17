@@ -77,6 +77,12 @@ and pull requests as part of the Fortran index initiative:
   [#746](https://github.com/fortran-lang/webpage/pull/746)
 * Python Fortran Rosetta Stone
   [#747](https://github.com/fortran-lang/webpage/pull/747)
+* Publish the package index as JSON at `/packages/index.json`
+  [#751](https://github.com/fortran-lang/webpage/pull/751)
+* Mention allocation-on-assignment in allocatable arrays section
+  [#620](https://github.com/fortran-lang/webpage/pull/620)
+* Revise package index review requirement
+  [#750](https://github.com/fortran-lang/webpage/pull/750)
 * Add or update package index packages:
   * https://github.com/fortran-lang/webpage/pull/670
   * https://github.com/fortran-lang/webpage/pull/603
