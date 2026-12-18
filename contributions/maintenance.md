@@ -10,6 +10,8 @@ and pull requests as part of the Fortran index initiative:
   [#627](https://github.com/fortran-lang/webpage/issues/627)
 * Add `build-systems` property to packages
   [#718](https://github.com/fortran-lang/webpage/issues/718)
+* Add a history page
+  [#752](https://github.com/fortran-lang/webpage/issues/752)
 
 ## PRs opened
 
@@ -83,6 +85,10 @@ and pull requests as part of the Fortran index initiative:
   [#620](https://github.com/fortran-lang/webpage/pull/620)
 * Revise package index review requirement
   [#750](https://github.com/fortran-lang/webpage/pull/750)
+* Add Fortran code snippet to landing page
+  [#600](https://github.com/fortran-lang/webpage/pull/600)
+* Add Brief History section to the webpage
+  [#218](https://github.com/fortran-lang/webpage/pull/218)
 * Add or update package index packages:
   * https://github.com/fortran-lang/webpage/pull/670
   * https://github.com/fortran-lang/webpage/pull/603
@@ -121,3 +127,7 @@ and pull requests as part of the Fortran index initiative:
 * Fortran index CAKE fellowship
   [#623](https://github.com/fortran-lang/webpage/pull/623)
 * Blog post on BTTFF3 [#687](https://github.com/fortran-lang/webpage/pull/687)
+* Fortran birthday advert
+  [#714](https://github.com/fortran-lang/webpage/pull/714)
+* Fortran birthday follow-up
+  [#753](https://github.com/fortran-lang/webpage/pull/753)
