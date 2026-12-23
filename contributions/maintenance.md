@@ -89,6 +89,10 @@ and pull requests as part of the Fortran index initiative:
   [#600](https://github.com/fortran-lang/webpage/pull/600)
 * Add Brief History section to the webpage
   [#218](https://github.com/fortran-lang/webpage/pull/218)
+* Link to multi-compiler Fortran playground in quickstart
+  [#754](https://github.com/fortran-lang/webpage/pull/754)
+* Populate community history page
+  [#755](https://github.com/fortran-lang/webpage/pull/755)
 * Add or update package index packages:
   * https://github.com/fortran-lang/webpage/pull/670
   * https://github.com/fortran-lang/webpage/pull/603
